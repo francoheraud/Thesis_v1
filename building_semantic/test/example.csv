@@ -1,0 +1,6 @@
+Point_Name,Description,Brick_Class,Equipment,,,,,
+RM101_ZAT,Room 101 Zone Air Temp,Zone_Air_Temperature_Sensor,RM101,,,,,
+RM101_ZASP,Room 101 Setpoint,Zone_Air_Temperature_Setpoint,RM101,,,,,
+AHU01_SF_STS,AHU 01 Supply Fan Status,Fan_Status,AHU_01,,,,,
+AHU01_DAT,AHU 01 Discharge Air Temp,Discharge_Air_Temperature_Sensor,AHU_01,,,,,
+VAV_101_DMPR,VAV 101 Damper Position,Damper_Position_Command,VAV_101,,,,,

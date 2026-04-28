@@ -1,0 +1,30 @@
+@prefix bldg: <http://example.org> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+bldg:AHU01_DAT a brick:Discharge_Air_Temperature_Sensor ;
+    rdfs:label "AHU 01 Discharge Air Temp" ;
+    brick:isPointOf bldg:AHU_01 .
+
+bldg:AHU01_SF_STS a brick:Fan_Status ;
+    rdfs:label "AHU 01 Supply Fan Status" ;
+    brick:isPointOf bldg:AHU_01 .
+
+bldg:RM101_ZASP a brick:Zone_Air_Temperature_Setpoint ;
+    rdfs:label "Room 101 Setpoint" ;
+    brick:isPointOf bldg:RM101 .
+
+bldg:RM101_ZAT a brick:Zone_Air_Temperature_Sensor ;
+    rdfs:label "Room 101 Zone Air Temp" ;
+    brick:isPointOf bldg:RM101 .
+
+bldg:VAV_101_DMPR a brick:Damper_Position_Command ;
+    rdfs:label "VAV 101 Damper Position" ;
+    brick:isPointOf bldg:VAV_101 .
+
+bldg:VAV_101 a brick:Equipment .
+
+bldg:AHU_01 a brick:Equipment .
+
+bldg:RM101 a brick:Equipment .
+
